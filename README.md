@@ -348,4 +348,4 @@ The application will be designed with a modular architecture to make it maintain
 
 **Technology:** MERN Stack
 
-**Repository:** SWENYX-StockWise
+**Repository:** SWYNEX-StockWise
