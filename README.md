@@ -347,5 +347,3 @@ The application will be designed with a modular architecture to make it maintain
 **Project Type:** Full-Stack Web Application
 
 **Technology:** MERN Stack
-
-**Repository:** SWYNEX-StockWise
